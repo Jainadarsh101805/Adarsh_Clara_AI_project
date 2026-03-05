@@ -1,0 +1,36 @@
+{
+    "account_id": "account_001",
+    "company_name": "Example Fire Protection",
+    "business_hours": {
+        "days": null,
+        "start": null,
+        "end": null,
+        "timezone": null
+    },
+    "office_address": "123 Safety Way, New York, NY",
+    "services_supported": [
+        "Fire Sprinkler",
+        "Alarm Systems"
+    ],
+    "emergency_definition": [
+        "Sprinkler Leaks"
+    ],
+    "emergency_routing_rules": [
+        "Transfer to Dispatch"
+    ],
+    "non_emergency_routing_rules": [
+        "Take Message"
+    ],
+    "call_transfer_rules": {
+        "timeout_seconds": null,
+        "retry_attempts": null
+    },
+    "integration_constraints": [],
+    "after_hours_flow_summary": "Greet and check for sprinkler leaks.",
+    "office_hours_flow_summary": "Greet and route to appropriate department.",
+    "questions_or_unknowns": [
+        "Exact business hours",
+        "Timezone"
+    ],
+    "notes": "Initial demo notes."
+}

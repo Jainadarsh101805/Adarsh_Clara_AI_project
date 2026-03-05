@@ -1,0 +1,36 @@
+{
+    "account_id": "account_001",
+    "company_name": "Example Fire Protection",
+    "business_hours": {
+        "days": "Monday-Friday",
+        "start": "8:00 AM",
+        "end": "5:00 PM",
+        "timezone": "EST"
+    },
+    "office_address": "123 Safety Way, New York, NY",
+    "services_supported": [
+        "Fire Sprinkler",
+        "Alarm Systems"
+    ],
+    "emergency_definition": [
+        "Sprinkler Leaks",
+        "Fire Alarm Trigger"
+    ],
+    "emergency_routing_rules": [
+        "Transfer to Dispatch"
+    ],
+    "non_emergency_routing_rules": [
+        "Take Message"
+    ],
+    "call_transfer_rules": {
+        "timeout_seconds": 60,
+        "retry_attempts": 2
+    },
+    "integration_constraints": [
+        "Never create sprinkler jobs in ServiceTrade"
+    ],
+    "after_hours_flow_summary": "Greet and check for sprinkler leaks.",
+    "office_hours_flow_summary": "Greet and route to appropriate department.",
+    "questions_or_unknowns": [],
+    "notes": "Initial demo notes."
+}
